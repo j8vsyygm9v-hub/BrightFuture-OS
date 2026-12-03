@@ -1,40 +1,40 @@
 {
   "v": 2,
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "brief": [
     {
       "mid": "ielts",
       "tag": "国际视野",
       "items": [
-        "BBC Learning English - 6 Minute English / Is Gen Z getting less intelligent?"
+        "BBC Learning English - 6 Minute English / Is ignoring someone ever OK?"
       ]
     },
     {
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "我国拟制定标准规范人形机器人伦理设计要求"
+        "外交部：日方应立即停止一切侵权挑衅举动"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "“法治文明与全球治理——新时代中国法治建设的理论与实践”研讨交流在京举行"
+        "员工家属欠债 企业被纠缠威胁？这是“软暴力”催收"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "四川先进材料，在供需对接中寻找产业“咬合点”"
+        "探访第八届浙江交博会：新技术勾勒智慧交通新图景"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "柬埔寨“高棉传统婚礼”申遗成功"
+        "视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署"
       ]
     },
     {
@@ -63,16 +63,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ BBC Learning English - 6 Minute English / Is ignoring someone ever OK? · BBC Learning English",
+                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203"
+                },
+                {
                   "text": "→ BBC Learning English - 6 Minute English / Is Gen Z getting less intelligent? · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126"
                 },
                 {
                   "text": "→ BBC Learning English - 6 Minute English / Are microplastics harming us? · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261119"
-                },
-                {
-                  "text": "→ BBC Learning English - 6 Minute English / Learning from different generations · BBC Learning English",
-                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261122"
                 }
               ]
             }
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 我国拟制定标准规范人形机器人伦理设计要求 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-02/10741734.shtml"
+                  "text": "→ 外交部：日方应立即停止一切侵权挑衅举动 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-04/10742402.shtml"
                 },
                 {
-                  "text": "→ 中国驻美大使：中美元首“深圳之约”为两国关系提供新的战略指引 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-02/10741702.shtml"
+                  "text": "→ 温建飞任浙江义乌市委书记 张锡锋任义乌市代市长 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-03/10742391.shtml"
                 },
                 {
-                  "text": "→ 中国团队自主研发系列成果助力刚果（金）铜钴矿床深部找矿突破 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-02/10741705.shtml"
+                  "text": "→ 广西公立医院改革全域提质 梧州示范项目带动就医负担稳步下降 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-03/10742383.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ “法治文明与全球治理——新时代中国法治建设的理论与实践”研讨交流在京举行 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-02/10741578.shtml"
+                  "text": "→ 员工家属欠债 企业被纠缠威胁？这是“软暴力”催收 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-03/10742040.shtml"
                 },
                 {
-                  "text": "→ 明确病理切片人格属性 陪诊代办丢片赔偿案落槌 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-02/10741474.shtml"
+                  "text": "→ 一专盯酒驾设局碰瓷的黑恶团伙落网 警方拆解作案套路 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-03/10741963.shtml"
                 },
                 {
-                  "text": "→ 揭底“稀释债权型”虚假诉讼案：即将进账两千万，冒出一堆“债权人” · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-02/10741312.shtml"
+                  "text": "→ 壹时评：让宪法走进人民群众，让法治融入日常生活 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-03/10741867.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 四川先进材料，在供需对接中寻找产业“咬合点” · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-02/10741722.shtml"
+                  "text": "→ 探访第八届浙江交博会：新技术勾勒智慧交通新图景 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-03/10742390.shtml"
                 },
                 {
-                  "text": "→ 银发经济风口之下 AI如何为康养产业破局 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-02/10741727.shtml"
+                  "text": "→ 如何让“AI时代”成为“人的时代”？2026 S大会寻找“解法” · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-03/10742387.shtml"
                 },
                 {
-                  "text": "→ 广西首座500千伏装配式变电站投产 500千伏变电站达30座 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-02/10741720.shtml"
+                  "text": "→ 第四届湖南省先进制造新材料博览会举行 “中部钛谷”加速崛起 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-03/10742379.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 柬埔寨“高棉传统婚礼”申遗成功 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-02/10741736.shtml"
+                  "text": "→ 视频丨“不希望宫古岛成为战场” 冲绳居民反对日政府军事部署 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-04/10742403.shtml"
                 },
                 {
-                  "text": "→ 巴西第三季度经济环比下降0.4% · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-02/10741735.shtml"
+                  "text": "→ 特朗普否认考虑撤换美防长赫格塞思 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-04/10742401.shtml"
                 },
                 {
-                  "text": "→ 南非警方调查殡葬行业欺诈案 涉及120余具遗体 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-02/10741713.shtml"
+                  "text": "→ 英国提前迎来季节性流感潮 住院患者升至近年同期高位 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-03/10742395.shtml"
                 }
               ]
             }
