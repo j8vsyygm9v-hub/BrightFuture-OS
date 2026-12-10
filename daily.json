@@ -1,40 +1,40 @@
 {
   "v": 2,
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "brief": [
     {
       "mid": "ielts",
       "tag": "国际视野",
       "items": [
-        "BBC Learning English - 6 Minute English / Is ignoring someone ever OK?"
+        "BBC Learning English - 6 Minute English / The future of Vietnam’s coffee"
       ]
     },
     {
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "中方：美情报机构混淆安全与竞争边界窃取别国商业机密扰乱全球经贸秩序"
+        "宁夏财政厅原副厅长朱剑被提起公诉"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "教主播人设造假，机构也要担责"
+        "美食博主诬陷商家“调包活虾”，法院判了"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "西安多措并举深化精准治污 绿色生产与智慧监测协同发力"
+        "美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职"
+        "梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演"
       ]
     },
     {
@@ -63,16 +63,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ BBC Learning English - 6 Minute English / The future of Vietnam’s coffee · BBC Learning English",
+                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210"
+                },
+                {
                   "text": "→ BBC Learning English - 6 Minute English / Is ignoring someone ever OK? · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203"
                 },
                 {
                   "text": "→ BBC Learning English - 6 Minute English / Is Gen Z getting less intelligent? · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126"
-                },
-                {
-                  "text": "→ BBC Learning English - 6 Minute English / Are microplastics harming us? · BBC Learning English",
-                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261119"
                 }
               ]
             }
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 中方：美情报机构混淆安全与竞争边界窃取别国商业机密扰乱全球经贸秩序 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-09/10745532.shtml"
+                  "text": "→ 宁夏财政厅原副厅长朱剑被提起公诉 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-10/10746350.shtml"
                 },
                 {
-                  "text": "→ 中国第二艘国产大型邮轮首次开启“海丝发现之旅”长航线 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-09/10745513.shtml"
+                  "text": "→ 我国提出的IEC农业生产系统电气化技术委员会正式成立 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-10/10746351.shtml"
                 },
                 {
-                  "text": "→ 北京首都机场今年旅客吞吐量已突破7000万人次 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-09/10745512.shtml"
+                  "text": "→ 中央经济工作会议在北京举行 习近平发表重要讲话 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-10/10746346.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 教主播人设造假，机构也要担责 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-09/10745334.shtml"
+                  "text": "→ 美食博主诬陷商家“调包活虾”，法院判了 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-10/10746210.shtml"
                 },
                 {
-                  "text": "→ 公安机关侦破一起非法生产销售兽用麻醉剂案 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-09/10745270.shtml"
+                  "text": "→ 黄土沟壑寻真相：西安法院实地勘验厘清知产案件迷局 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-10/10746300.shtml"
                 },
                 {
-                  "text": "→ 网约日租房暗藏监管漏洞 如何守好未成年人住宿“安全门”？ · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-08/10745089.shtml"
+                  "text": "→ “九五”普法怎么干？山东勾勒五年“路线图” · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-09/10745785.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 西安多措并举深化精准治污 绿色生产与智慧监测协同发力 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-09/10745503.shtml"
+                  "text": "→ 美的空调全球首创双系统与集成阀岛，与张雪机车签约2027赛季 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-10/10746345.shtml"
                 },
                 {
-                  "text": "→ A股收评：超4400只个股飘绿，三大指数集体收跌 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-09/10745505.shtml"
+                  "text": "→ 天津落地首单浮动利率“三农”专项金融债券 规模30亿元 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-10/10746339.shtml"
                 },
                 {
-                  "text": "→ 12月9日“农产品批发价格200指数”比昨天上升0.26个点 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-09/10745483.shtml"
+                  "text": "→ 上海打造国际组织落地发展首选地和集聚新高地 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-10/10746335.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 东西问丨与特朗普相伴近10年，白宫通讯主任张振熙宣布将离职 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-09/10745441.shtml"
+                  "text": "→ 梁杰财家属代理律师发声：家属盼正义得到伸张，希望有关讨论推动修法避免悲剧重演 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-10/10746322.shtml"
                 },
                 {
-                  "text": "→ 梁杰财原定本月回国探母，前同事落泪讲述：“他是好人，什么都没做错，就这样被活活打死” · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-09/10745437.shtml"
+                  "text": "→ 韩国国会通过最高法院院长弹劾案 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-10/10746191.shtml"
                 },
                 {
-                  "text": "→ 白宫通讯主任张振熙宣布将离职 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-09/10745431.shtml"
+                  "text": "→ 韩媒：韩国国会表决通过弹劾最高法院院长动议案 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-10/10746315.shtml"
                 }
               ]
             }
