@@ -1,40 +1,40 @@
 {
   "v": 2,
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "brief": [
     {
       "mid": "ielts",
       "tag": "国际视野",
       "items": [
-        "BBC Learning English - 6 Minute English / The future of Vietnam’s coffee"
+        "BBC Learning English - 6 Minute English / How to enjoy winter"
       ]
     },
     {
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "封关一年，海南热度持续攀升"
+        "专属通道上线 我国首个科考船专用口岸今天落地启用"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "借5000元3天后要还8000元，这样的贷款合法吗？"
+        "一揽子调解，化解数十个潜在司法程序"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉"
+        "12月18日央行开展2465亿元隔夜逆回购操作"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "中柬音乐交流专场活动在柬埔寨金边举行"
+        "美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决"
       ]
     },
     {
@@ -63,16 +63,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ BBC Learning English - 6 Minute English / How to enjoy winter · BBC Learning English",
+                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217"
+                },
+                {
                   "text": "→ BBC Learning English - 6 Minute English / The future of Vietnam’s coffee · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210"
                 },
                 {
                   "text": "→ BBC Learning English - 6 Minute English / Is ignoring someone ever OK? · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261203"
-                },
-                {
-                  "text": "→ BBC Learning English - 6 Minute English / Is Gen Z getting less intelligent? · BBC Learning English",
-                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261126"
                 }
               ]
             }
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 封关一年，海南热度持续攀升 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-17/10750167.shtml"
+                  "text": "→ 专属通道上线 我国首个科考船专用口岸今天落地启用 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-18/10750798.shtml"
                 },
                 {
-                  "text": "→ 展览场馆服务两项新国标发布 明年3月起实施 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-17/10750171.shtml"
+                  "text": "→ 九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-18/10750783.shtml"
                 },
                 {
-                  "text": "→ 湖南省生态环境厅原党组副书记、副厅长黄宇被“双开” · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-17/10750148.shtml"
+                  "text": "→ 低温持续 部分高速国省干道路段将受降雪影响 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-18/10750775.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ 一揽子调解，化解数十个潜在司法程序 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-17/10750439.shtml"
+                },
+                {
+                  "text": "→ 跨境车辆夹藏289只活体龟 警方斩断地下“异宠”交易通道 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-17/10750286.shtml"
+                },
+                {
                   "text": "→ 借5000元3天后要还8000元，这样的贷款合法吗？ · 中国新闻网·法治",
                   "href": "https://www.chinanews.com.cn/fz/2026/12-17/10750090.shtml"
-                },
-                {
-                  "text": "→ 冒充监管喊你“退旧换新”？新型保单骗局盯上年金、寿险持有人 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-16/10749760.shtml"
-                },
-                {
-                  "text": "→ 收到“车辆召回”短信别急着点！警方拆解新型诈骗套路 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-16/10749653.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 中国人寿获“金标杆·新金融竞争力”“21世纪金融竞争力优秀案例”等多项荣誉 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-17/10750146.shtml"
+                  "text": "→ 12月18日央行开展2465亿元隔夜逆回购操作 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-18/10750789.shtml"
                 },
                 {
-                  "text": "→ 护航企业出海 联通内外市场：交通银行锻造跨境金融新优势 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-17/10750144.shtml"
+                  "text": "→ 12月18日人民币对美元中间价报6.7060 上调27个基点 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-18/10750787.shtml"
                 },
                 {
-                  "text": "→ 12月17日央行开展2625亿元隔夜逆回购操作 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-17/10750135.shtml"
+                  "text": "→ 九部门印发《国家人形机器人产业标准体系建设指南（2026版）》 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-18/10750785.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 中柬音乐交流专场活动在柬埔寨金边举行 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-17/10750160.shtml"
+                  "text": "→ 美参众两院推翻特朗普对公开更多爱泼斯坦案文件法案的否决 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-18/10750740.shtml"
                 },
                 {
-                  "text": "→ 最新天文研究：天基观测地球建模或助探寻类地宜居行星 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-17/10750114.shtml"
+                  "text": "→ 美国30年期贷款利率降至7.15% 为5周来最低值 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-18/10750762.shtml"
                 },
                 {
-                  "text": "→ 云南援建尼泊尔太阳能公共浴室交付使用 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-17/10750085.shtml"
+                  "text": "→ 法国出生大熊猫双胞胎“欢黎黎”和“圆嘟嘟”启程回国 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-18/10750766.shtml"
                 }
               ]
             }
