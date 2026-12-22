@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "brief": [
     {
       "mid": "ielts",
@@ -13,7 +13,7 @@
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "时政微周刊丨总书记的一周（12月14日—12月20日）"
+        "联影：把高端医疗装备的“命门”握在自己手中"
       ]
     },
     {
@@ -27,14 +27,14 @@
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "贵阳：老城烟火里长出新消费"
+        "中国快递年业务量首次突破2000亿件"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "AI成网络攻击“利器”，全球打响网络安全防御战"
+        "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈"
       ]
     },
     {
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 时政微周刊丨总书记的一周（12月14日—12月20日） · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-21/10752203.shtml"
+                  "text": "→ 联影：把高端医疗装备的“命门”握在自己手中 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml"
                 },
                 {
-                  "text": "→ 大国元首外交，跨山越海再谱新篇 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-21/10752196.shtml"
+                  "text": "→ 攻坚，向着高原病！ · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-22/10752795.shtml"
                 },
                 {
-                  "text": "→ 当AI接手基础工作，年轻人如何成长 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-21/10752209.shtml"
+                  "text": "→ 王沪宁对越南进行正式友好访问 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 贵阳：老城烟火里长出新消费 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-21/10752213.shtml"
+                  "text": "→ 中国快递年业务量首次突破2000亿件 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml"
                 },
                 {
-                  "text": "→ 10所高校留学生齐聚广西汽车城比拼新能源技术 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-21/10752183.shtml"
+                  "text": "→ 一个雪季挣两三万，雪场来了群“候鸟”教练 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml"
                 },
                 {
-                  "text": "→ 12月21日央行开展3960亿元隔夜逆回购操作 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-21/10752205.shtml"
+                  "text": "→ 2026年度热词，为何偏偏是“人”？ · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-22/10752776.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ AI成网络攻击“利器”，全球打响网络安全防御战 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-21/10752170.shtml"
+                  "text": "→ 闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml"
                 },
                 {
-                  "text": "→ 美“星舰”第16次试飞被叫停 马斯克发声 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-21/10752165.shtml"
+                  "text": "→ 日本多方反对新版“安保三文件”：朝危险方向越走越远 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml"
                 },
                 {
-                  "text": "→ 一场枪击引发“外交罗生门”，印度东西两线齐戒备 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-21/10752163.shtml"
+                  "text": "→ 日政府规划新增自卫队部队及基地 系列动作危害地区安全 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml"
                 }
               ]
             }
