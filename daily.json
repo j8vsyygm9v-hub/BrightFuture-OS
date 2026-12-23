@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "brief": [
     {
       "mid": "ielts",
@@ -13,28 +13,28 @@
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "联影：把高端医疗装备的“命门”握在自己手中"
+        "国台办：两岸服务业优势互补 理应合作共赢"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "困在“48小时”里的工伤认定"
+        "发生事故签协议9700元“私了” 伤者事后查出十级伤残，损失合计17万"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "中国快递年业务量首次突破2000亿件"
+        "新旧动能转换的压力，为何也是中国经济前行的动力"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈"
+        "美国知名演员、导演克林特·伊斯特伍德去世 终年96岁"
       ]
     },
     {
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 联影：把高端医疗装备的“命门”握在自己手中 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-22/10752803.shtml"
+                  "text": "→ 国台办：两岸服务业优势互补 理应合作共赢 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-23/10753348.shtml"
                 },
                 {
-                  "text": "→ 攻坚，向着高原病！ · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-22/10752795.shtml"
+                  "text": "→ 台湾艺人主持“双城论坛”遭绿营侧翼攻击 国台办回应 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-23/10753342.shtml"
                 },
                 {
-                  "text": "→ 王沪宁对越南进行正式友好访问 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-22/10752785.shtml"
+                  "text": "→ 国台办：“和平统一、一国两制”是解决台湾问题的最佳方式 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-23/10753339.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ 发生事故签协议9700元“私了” 伤者事后查出十级伤残，损失合计17万 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-23/10753346.shtml"
+                },
+                {
+                  "text": "→ “榜一大哥”打赏几万 利用假工程反手骗走主播百万元 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-22/10752981.shtml"
+                },
+                {
                   "text": "→ 困在“48小时”里的工伤认定 · 中国新闻网·法治",
                   "href": "https://www.chinanews.com.cn/fz/2026/12-21/10752200.shtml"
-                },
-                {
-                  "text": "→ 董煜：优化民营经济发展环境法治要先行 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-20/10751915.shtml"
-                },
-                {
-                  "text": "→ 香港O记在全港展开反罪恶及反黑社会行动：拘捕79人，最小11岁、最大72岁 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-20/10751864.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 中国快递年业务量首次突破2000亿件 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-22/10752796.shtml"
+                  "text": "→ 新旧动能转换的压力，为何也是中国经济前行的动力 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-23/10753343.shtml"
                 },
                 {
-                  "text": "→ 一个雪季挣两三万，雪场来了群“候鸟”教练 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-22/10752802.shtml"
+                  "text": "→ 智能体越能干，越需管得好 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-23/10753352.shtml"
                 },
                 {
-                  "text": "→ 2026年度热词，为何偏偏是“人”？ · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-22/10752776.shtml"
+                  "text": "→ 海南自贸港封关运作成效显现 “零关税”带来多重利好 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-23/10753341.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 闪评丨高市政府不支持率创新高 扩军与民生形成零和博弈 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-22/10752782.shtml"
+                  "text": "→ 美国知名演员、导演克林特·伊斯特伍德去世 终年96岁 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-23/10753357.shtml"
                 },
                 {
-                  "text": "→ 日本多方反对新版“安保三文件”：朝危险方向越走越远 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-22/10752794.shtml"
+                  "text": "→ 日本防卫预算将连续第15年创新高 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-23/10753288.shtml"
                 },
                 {
-                  "text": "→ 日政府规划新增自卫队部队及基地 系列动作危害地区安全 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-22/10752774.shtml"
+                  "text": "→ “日本应立即停止威胁地区和平稳定的行动” · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-23/10753284.shtml"
                 }
               ]
             }
