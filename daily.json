@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "brief": [
     {
       "mid": "ielts",
@@ -13,28 +13,28 @@
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "我国成功发射吉利星座07组卫星"
+        "(两岸新发现)向新而行：台湾青年触摸光谷智能机器人科创脉动"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "一图读懂·公益诉讼检察工作情况"
+        "电诈资金“洗白”新路径：购买迪士尼门票并在数小时内核销"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "国家统计局：1—11月份规模以上工业企业利润继续较快增长"
+        "A股周一开盘：超4000只个股飘绿，三大指数集体低开"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "古巴国家主席：古巴不会投降 也不会措手不及"
+        "与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈"
       ]
     },
     {
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 我国成功发射吉利星座07组卫星 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-27/10755463.shtml"
+                  "text": "→ (两岸新发现)向新而行：台湾青年触摸光谷智能机器人科创脉动 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-28/10755792.shtml"
                 },
                 {
-                  "text": "→ 海军四川舰试验稳步推进 创新设计带来哪些新能力？ · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-27/10755462.shtml"
+                  "text": "→ 招标投标法修订草案二审 明确国家完善全链条全领域监管 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-28/10755815.shtml"
                 },
                 {
-                  "text": "→ 我国成功发射吉利星座07组卫星 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-27/10755460.shtml"
+                  "text": "→ 中国人民银行法修订草案二审 明确宏观审慎管理目标 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2026/12-28/10755812.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ 电诈资金“洗白”新路径：购买迪士尼门票并在数小时内核销 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-28/10755813.shtml"
+                },
+                {
+                  "text": "→ 线上“精装修”，线下“毛坯房”——“幽灵外卖”新变种调查 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-28/10755771.shtml"
+                },
+                {
                   "text": "→ 一图读懂·公益诉讼检察工作情况 · 中国新闻网·法治",
                   "href": "https://www.chinanews.com.cn/fz/2026/12-25/10755105.shtml"
-                },
-                {
-                  "text": "→ 专盯年轻男性 敲诈勒索上千人！警方起底美容店强迫交易套路 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-25/10754752.shtml"
-                },
-                {
-                  "text": "→ “你的钱被拿去买猪了！” 揭开诈骗团伙买猪、屠宰、变现洗钱新套路 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-25/10754716.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 国家统计局：1—11月份规模以上工业企业利润继续较快增长 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-27/10755466.shtml"
+                  "text": "→ A股周一开盘：超4000只个股飘绿，三大指数集体低开 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-28/10755802.shtml"
                 },
                 {
-                  "text": "→ 国家统计局：1—11月份全国规模以上工业企业利润增长14.8% · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-27/10755464.shtml"
+                  "text": "→ 国家统计局：经最终核实2025年GDP现价总量为1400573亿元 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-28/10755777.shtml"
                 },
                 {
-                  "text": "→ 武宜高铁开通一周年 宜昌北站客流超200万 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-27/10755455.shtml"
+                  "text": "→ 12月28日央行开展560亿元隔夜逆回购操作 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2026/12-28/10755760.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 古巴国家主席：古巴不会投降 也不会措手不及 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-27/10755461.shtml"
+                  "text": "→ 与高市早苗会谈20分钟 日本文部科学大臣宣布已递交辞呈 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-28/10755800.shtml"
                 },
                 {
-                  "text": "→ 以军称打死黎真主党武装总参谋长 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-27/10755434.shtml"
+                  "text": "→ 塞尔维亚“学生再次获胜”公民团体宣布萨伊契奇赢得总统选举 武契奇祝贺 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-28/10755784.shtml"
                 },
                 {
-                  "text": "→ 巴西南部一养老院火灾致14人死亡 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-27/10755429.shtml"
+                  "text": "→ 日本“海外拜鬼”露出认知战獠牙 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2026/12-28/10755769.shtml"
                 }
               ]
             }
