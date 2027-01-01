@@ -1,40 +1,40 @@
 {
   "v": 2,
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "brief": [
     {
       "mid": "ielts",
       "tag": "国际视野",
       "items": [
-        "BBC Learning English - 6 Minute English / What makes a good gift?"
+        "BBC Learning English - 6 Minute English / Why can alcohol make you anxious?"
       ]
     },
     {
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "事关儿童手表安全 这一强制性国家标准发布"
+        "习近平向瑞士新任联邦主席卡西斯致贺电"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "因“AI转型、岗位消亡”被辞退，法院怎么判？"
+        "虚假汽车召回短信暗藏陷阱 多地车主接连中招"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "海南多措并举吸引航运保险资源集聚"
+        "习近平主席新年贺词里的数字"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "深化澜湄环境合作 共绘绿色发展新篇章"
+        "特朗普任命李·泽尔丁为美国常驻联合国代理代表"
       ]
     },
     {
@@ -63,16 +63,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ BBC Learning English - 6 Minute English / Why can alcohol make you anxious? · BBC Learning English",
+                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261231"
+                },
+                {
                   "text": "→ BBC Learning English - 6 Minute English / What makes a good gift? · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261224"
                 },
                 {
                   "text": "→ BBC Learning English - 6 Minute English / How to enjoy winter · BBC Learning English",
                   "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261217"
-                },
-                {
-                  "text": "→ BBC Learning English - 6 Minute English / The future of Vietnam’s coffee · BBC Learning English",
-                  "href": "https://www.bbc.co.uk/learningenglish/english/features/6-minute-english_2026/ep-261210"
                 }
               ]
             }
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 事关儿童手表安全 这一强制性国家标准发布 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-31/10757802.shtml"
+                  "text": "→ 习近平向瑞士新任联邦主席卡西斯致贺电 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml"
                 },
                 {
-                  "text": "→ 108里！这一走，就是31年 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-31/10757772.shtml"
+                  "text": "→ 这一年，中国的航天答卷 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml"
                 },
                 {
-                  "text": "→ 习近平致信祝贺中国国际电视台开播10周年 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2026/12-31/10757797.shtml"
+                  "text": "→ 祝福祖国！天安门广场举行新年首场升旗仪式 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ 虚假汽车召回短信暗藏陷阱 多地车主接连中招 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml"
+                },
+                {
                   "text": "→ 因“AI转型、岗位消亡”被辞退，法院怎么判？ · 中国新闻网·法治",
                   "href": "https://www.chinanews.com.cn/fz/2026/12-31/10757664.shtml"
                 },
                 {
                   "text": "→ 地铁站发现可疑行李，香港警方出动拆弹车！一名28岁日籍男子被捕，涉嫌“炸弹吓诈” · 中国新闻网·法治",
                   "href": "https://www.chinanews.com.cn/fz/2026/12-30/10757609.shtml"
-                },
-                {
-                  "text": "→ 明晰纠纷裁判尺度 规范航空业态发展 · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-30/10757264.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 海南多措并举吸引航运保险资源集聚 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-31/10757792.shtml"
+                  "text": "→ 习近平主席新年贺词里的数字 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2027/01-01/10758314.shtml"
                 },
                 {
-                  "text": "→ 2026中国经济回眸｜激活“大”的潜能 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-31/10757754.shtml"
+                  "text": "→ 中国机遇清单 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml"
                 },
                 {
-                  "text": "→ 商务部新闻发言人就调整对加拿大反歧视措施答记者问 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2026/12-31/10757786.shtml"
+                  "text": "→ 外籍创业者逐梦海南自贸港 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 深化澜湄环境合作 共绘绿色发展新篇章 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-31/10757736.shtml"
+                  "text": "→ 特朗普任命李·泽尔丁为美国常驻联合国代理代表 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml"
                 },
                 {
-                  "text": "→ 印尼爪哇岛南部海域发生6.0级地震 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-31/10757782.shtml"
+                  "text": "→ 谈及古美对话，古巴国家主席最新发声 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml"
                 },
                 {
-                  "text": "→ 2026国际风云十大瞬间：变局、危机、考验、革新与告别 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2026/12-31/10757737.shtml"
+                  "text": "→ 特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml"
                 }
               ]
             }
