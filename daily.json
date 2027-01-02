@@ -1,6 +1,6 @@
 {
   "v": 2,
-  "date": "2027-01-01",
+  "date": "2027-01-02",
   "brief": [
     {
       "mid": "ielts",
@@ -13,28 +13,28 @@
       "mid": "gongkao",
       "tag": "政治洞察",
       "items": [
-        "习近平向瑞士新任联邦主席卡西斯致贺电"
+        "宋涛致台湾同胞新年寄语：乘势而上 阔步向前"
       ]
     },
     {
       "mid": "law",
       "tag": "法律专业",
       "items": [
-        "虚假汽车召回短信暗藏陷阱 多地车主接连中招"
+        "老人被骗、环境遭破坏 这部法律为“众人之事”撑腰"
       ]
     },
     {
       "mid": "finance",
       "tag": "财富管理",
       "items": [
-        "习近平主席新年贺词里的数字"
+        "（经济观察）国际美妆品牌入华 海南试点辟新路"
       ]
     },
     {
       "mid": "intern",
       "tag": "职业成长",
       "items": [
-        "特朗普任命李·泽尔丁为美国常驻联合国代理代表"
+        "伊朗媒体称发布红色网络警报应对可能发生的网络安全事件"
       ]
     },
     {
@@ -160,16 +160,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 习近平向瑞士新任联邦主席卡西斯致贺电 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758364.shtml"
+                  "text": "→ 宋涛致台湾同胞新年寄语：乘势而上 阔步向前 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2027/01-02/10758875.shtml"
                 },
                 {
-                  "text": "→ 这一年，中国的航天答卷 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758349.shtml"
+                  "text": "→ 西藏阿里集中记录到雪豹、猞猁等顶级食肉物种种群繁殖 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2027/01-02/10758851.shtml"
                 },
                 {
-                  "text": "→ 祝福祖国！天安门广场举行新年首场升旗仪式 · 中国新闻网·时政",
-                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758331.shtml"
+                  "text": "→ 习言道丨习近平牵挂的甘肃会宁受灾群众，过了个暖乎乎的新年 · 中国新闻网·时政",
+                  "href": "https://www.chinanews.com.cn/gn/2027/01-01/10758786.shtml"
                 }
               ]
             }
@@ -257,16 +257,16 @@
               "type": "links",
               "items": [
                 {
+                  "text": "→ 老人被骗、环境遭破坏 这部法律为“众人之事”撑腰 · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2027/01-01/10758457.shtml"
+                },
+                {
+                  "text": "→ 单位群里发“退税通知”？这些补贴类套路千万别信！ · 中国新闻网·法治",
+                  "href": "https://www.chinanews.com.cn/fz/2027/01-01/10758452.shtml"
+                },
+                {
                   "text": "→ 虚假汽车召回短信暗藏陷阱 多地车主接连中招 · 中国新闻网·法治",
                   "href": "https://www.chinanews.com.cn/fz/2026/12-31/10757899.shtml"
-                },
-                {
-                  "text": "→ 因“AI转型、岗位消亡”被辞退，法院怎么判？ · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-31/10757664.shtml"
-                },
-                {
-                  "text": "→ 地铁站发现可疑行李，香港警方出动拆弹车！一名28岁日籍男子被捕，涉嫌“炸弹吓诈” · 中国新闻网·法治",
-                  "href": "https://www.chinanews.com.cn/fz/2026/12-30/10757609.shtml"
                 }
               ]
             }
@@ -373,16 +373,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 习近平主席新年贺词里的数字 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2027/01-01/10758314.shtml"
+                  "text": "→ （经济观察）国际美妆品牌入华 海南试点辟新路 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2027/01-02/10758878.shtml"
                 },
                 {
-                  "text": "→ 中国机遇清单 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2027/01-01/10758339.shtml"
+                  "text": "→ 地面低空太空三层布局 长春新一代通信网迭代成型 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2027/01-02/10758859.shtml"
                 },
                 {
-                  "text": "→ 外籍创业者逐梦海南自贸港 · 中国新闻网·财经",
-                  "href": "https://www.chinanews.com.cn/cj/2027/01-01/10758323.shtml"
+                  "text": "→ 海口空港综合保税区扩区开工 拓展“修全球飞机”产业空间 · 中国新闻网·财经",
+                  "href": "https://www.chinanews.com.cn/cj/2027/01-02/10758857.shtml"
                 }
               ]
             }
@@ -540,16 +540,16 @@
               "type": "links",
               "items": [
                 {
-                  "text": "→ 特朗普任命李·泽尔丁为美国常驻联合国代理代表 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2027/01-01/10758361.shtml"
+                  "text": "→ 伊朗媒体称发布红色网络警报应对可能发生的网络安全事件 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2027/01-02/10758879.shtml"
                 },
                 {
-                  "text": "→ 谈及古美对话，古巴国家主席最新发声 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2027/01-01/10758363.shtml"
+                  "text": "→ 特朗普：美国和以色列对伊朗发动的军事行动“远未结束” · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2027/01-02/10758874.shtml"
                 },
                 {
-                  "text": "→ 特朗普宣布：任命李·泽尔丁为美国常驻联合国代理代表 · 中国新闻网·国际",
-                  "href": "https://www.chinanews.com.cn/gj/2027/01-01/10758320.shtml"
+                  "text": "→ 特朗普：对伊朗的打击“十分成功”，将召开新闻发布会 · 中国新闻网·国际",
+                  "href": "https://www.chinanews.com.cn/gj/2027/01-02/10758872.shtml"
                 }
               ]
             }
